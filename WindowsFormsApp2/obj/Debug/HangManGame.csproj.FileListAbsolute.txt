@@ -1,0 +1,23 @@
+C:\Users\user\source\repos\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\user\source\repos\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\user\source\repos\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\HangManGame.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\HangManGame.csproj.GenerateResource.cache
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\HangManGame.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form4.resources
+C:\Users\user\source\repos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form3.resources
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\HangManGame.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\HangManGame.csproj.GenerateResource.cache
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\HangManGame.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.welcomForm.resources
+C:\Users\user\OneDrive - Eduvos\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.MainForm.resources
